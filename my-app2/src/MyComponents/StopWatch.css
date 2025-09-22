@@ -1,0 +1,41 @@
+.div1{
+    background-color: burlywood;
+    padding: 100px;
+  border-radius: 100px;
+    
+}
+.h1{
+    color: black;
+    font-style: italic;
+}
+.p{
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.tic{
+    display: inline-block;
+    padding: 20px 40px;
+    margin: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: whitesmoke;
+    border-radius: 20px;
+    background-color: rgb(22, 24, 22);
+}
+
+.btn1{
+    background-color: rgb(28, 129, 187);
+    padding: 12px;
+    margin-right: 4px;
+}
+.btn2{
+    background-color: rgb(47, 194, 11);
+    padding: 12px;
+    margin-right: 4px;
+}
+.btn3{
+    background-color: rgb(164, 236, 19);
+    padding: 12px;
+    margin-right: 4px;
+}
